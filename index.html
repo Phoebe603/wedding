@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="zh-TW" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Hung Yi & Fu Ko Wedding Invitation</title>
+
+    <!-- Google Fonts: Cormorant Garamond & Noto Serif TC -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Noto+Serif+TC:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS with custom Morandi design tokens -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'morandi-gold': '#d4a373',
+                        'morandi-green': '#8da399',
+                        'light-bg': '#fcfbf9',
+                    },
+                    fontFamily: {
+                        'cormorant': ['"Cormorant Garamond"', 'serif'],
+                        'noto': ['"Noto Serif TC"', 'serif'],
+                    },
+                    boxShadow: {
+                        'soft-glow': '0 8px 30px rgba(212, 163, 115, 0.08)',
+                        'card': '0 6px 24px rgba(141, 163, 153, 0.06)',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            background-color: #fcfbf9;
+            font-family: "Noto Serif TC", serif;
+            color: #4a4a4a;
+            overflow-x: hidden;
+        }
+
+        /* Premium Glassmorphic Header Navigation */
+        .glass-nav {
+            background: rgba(252, 251, 249, 0.88);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(212, 163, 115, 0.12);
+        }
+
+        /* Hero Image overlay for superior readability */
+        .hero-overlay {
+            background: linear-gradient(to bottom, rgba(0,0,0,0.25) 0%, rgba(0,0,0,0.55) 100%);
+        }
+
+        /* Form elements active styling resets */
+        input:focus, select:focus, textarea:focus {
+            outline: none;
+            border-color: #d4a373;
+            box-shadow: 0 0 0 1px #d4a373;
+        }
+
+        /* Pure CSS dynamic height accordion */
+        .accordion-content {
+            transition: max-height 0.4s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.4s ease;
+            max-height: 0;
+            opacity: 0;
+            overflow: hidden;
+        }
+        .accordion-content.open {
+            max-height: 500px;
+            opacity: 1;
+        }
+
+        /* Vertical text styling for Morandi countdown units */
+        .writing-vertical {
+            writing-mode: vertical-lr;
+            text-orientation: mixed;
+        }
+
+        /* Custom scrollbars for a premium editorial look */
+        ::-webkit-scrollbar {
+            width: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #fcfbf9;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #d4a373;
+            border-radius: 3px;
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-morandi-gold selection:text-white overflow-x-hidden w-full">
+
+    <nav class="fixed top-0 w-full z-50 glass-nav transition-all duration-300">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="font-cormorant text-2xl font-medium tracking-wider text-gray-800">H <span class="text-morandi-gold">&</span> F</a>
+            <div class="space-x-8 text-sm font-noto tracking-widest hidden md:flex text-gray-600">
+                <a href="#about" class="hover:text-morandi-gold transition-colors duration-300">關於我們</a>
+                <a href="#details" class="hover:text-morandi-gold transition-colors duration-300">婚禮詳情</a>
+                <a href="#rsvp" class="hover:text-morandi-gold transition-colors duration-300">出席回函</a>
+            </div>
+            <!-- Handheld device quick-links -->
+            <div class="md:hidden flex items-center space-x-4 text-xs font-noto tracking-widest">
+                <a href="#details" class="text-gray-600 hover:text-morandi-gold">詳情</a>
+                <a href="#rsvp" class="text-gray-600 hover:text-morandi-gold">回函</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="relative w-full h-screen flex items-center justify-center overflow-hidden">
+        <!-- Optimized preloaded romantic engagement background photo -->
+        <img src="https://i.postimg.cc/v8tFRnZN/8J0A0130.jpg" alt="Hung Yi & Fu Ko Cover" class="absolute inset-0 w-full h-full object-cover object-center z-0 scale-100 animate-[pulse_18s_ease-in-out_infinite_alternate]" onerror="this.src='https://placehold.co/1920x1080/f1ebe4/8da399?text=Hung+Yi+%26+Fu+Ko'">
+        <div class="absolute inset-0 hero-overlay z-10"></div>
+        
+        <!-- Center Floating Typography Content -->
+        <div class="relative z-20 text-center text-white px-4 flex flex-col items-center mt-12 w-full max-w-full">
+            <p class="font-noto text-[10px] sm:text-xs md:text-sm tracking-[0.3em] mb-4 text-white/80 drop-shadow-md whitespace-nowrap">WE ARE GETTING MARRIED</p>
+            
+            <!-- Bride and groom names with responsive fluid size ensuring absolute single-line on all screens -->
+            <h1 class="font-cormorant text-3xl min-[360px]:text-4xl min-[410px]:text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-medium tracking-widest mb-6 drop-shadow-lg whitespace-nowrap">
+                Hung Yi <span class="text-morandi-gold italic px-1 sm:px-2">&</span> Fu Ko
+            </h1>
+            
+            <div class="w-px h-12 sm:h-16 bg-white/40 mb-6"></div>
+            
+            <!-- Dynamic customized tagline matching client's romantic style safely sized on mobile -->
+            <p class="font-noto text-sm min-[360px]:text-base min-[410px]:text-lg sm:text-xl md:text-2xl tracking-[0.15em] font-light drop-shadow-md text-white/95 whitespace-nowrap">
+                你是我的今天，和所有的明天
+            </p>
+            
+            <p class="font-cormorant text-md min-[360px]:text-lg sm:text-xl md:text-2xl lg:text-3xl tracking-widest mt-6 font-light text-morandi-gold drop-shadow-md whitespace-nowrap">
+                September 20, 2026
+            </p>
+        </div>
+    </header>
+
+    <section id="about" class="py-20 bg-light-bg relative w-full overflow-hidden">
+        <div class="max-w-4xl mx-auto px-4 w-full">
+            <div class="text-center mb-10">
+                <h2 class="font-cormorant text-2xl sm:text-3xl text-morandi-gold tracking-widest mb-2">COUNTDOWN</h2>
+                <p class="font-noto text-xs sm:text-sm text-gray-400 tracking-[0.2em] whitespace-nowrap">迎接美好時刻</p>
+            </div>
+            
+            <!-- Non-wrapping elegant straight-layout countdown timer grid -->
+            <div class="flex flex-row flex-nowrap justify-center gap-1.5 min-[375px]:gap-2 sm:gap-4 md:gap-6 w-full max-w-lg mx-auto overflow-hidden px-1" id="countdown-container">
+                <!-- Days Card Component -->
+                <div class="bg-white rounded-xl shadow-soft-glow p-2 min-[375px]:p-3 sm:p-5 flex items-center justify-center min-w-0 flex-1 border border-gray-100/50">
+                    <div class="flex items-center space-x-1.5 xs:space-x-2 sm:space-x-3">
+                        <span id="cd-days" class="font-cormorant text-xl min-[360px]:text-2xl min-[410px]:text-3xl sm:text-4xl md:text-5xl text-gray-800 leading-none font-semibold w-6 min-[360px]:w-8 min-[410px]:w-10 text-right">00</span>
+                        <div class="w-px h-6 xs:h-8 sm:h-10 bg-morandi-gold/30"></div>
+                        <span class="font-noto text-[9px] min-[360px]:text-[10px] sm:text-xs text-morandi-green tracking-wider writing-vertical whitespace-nowrap">Days</span>
+                    </div>
+                </div>
+                <!-- Hours Card Component -->
+                <div class="bg-white rounded-xl shadow-soft-glow p-2 min-[375px]:p-3 sm:p-5 flex items-center justify-center min-w-0 flex-1 border border-gray-100/50">
+                    <div class="flex items-center space-x-1.5 xs:space-x-2 sm:space-x-3">
+                        <span id="cd-hours" class="font-cormorant text-xl min-[360px]:text-2xl min-[410px]:text-3xl sm:text-4xl md:text-5xl text-gray-800 leading-none font-semibold w-6 min-[360px]:w-8 min-[410px]:w-10 text-right">00</span>
+                        <div class="w-px h-6 xs:h-8 sm:h-10 bg-morandi-gold/30"></div>
+                        <span class="font-noto text-[9px] min-[360px]:text-[10px] sm:text-xs text-morandi-green tracking-wider writing-vertical whitespace-nowrap">Hrs</span>
+                    </div>
+                </div>
+                <!-- Minutes Card Component -->
+                <div class="bg-white rounded-xl shadow-soft-glow p-2 min-[375px]:p-3 sm:p-5 flex items-center justify-center min-w-0 flex-1 border border-gray-100/50">
+                    <div class="flex items-center space-x-1.5 xs:space-x-2 sm:space-x-3">
+                        <span id="cd-minutes" class="font-cormorant text-xl min-[360px]:text-2xl min-[410px]:text-3xl sm:text-4xl md:text-5xl text-gray-800 leading-none font-semibold w-6 min-[360px]:w-8 min-[410px]:w-10 text-right">00</span>
+                        <div class="w-px h-6 xs:h-8 sm:h-10 bg-morandi-gold/30"></div>
+                        <span class="font-noto text-[9px] min-[360px]:text-[10px] sm:text-xs text-morandi-green tracking-wider writing-vertical whitespace-nowrap">Min</span>
+                    </div>
+                </div>
+                <!-- Seconds Card Component -->
+                <div class="bg-white rounded-xl shadow-soft-glow p-2 min-[375px]:p-3 sm:p-5 flex items-center justify-center min-w-0 flex-1 border border-gray-100/50">
+                    <div class="flex items-center space-x-1.5 xs:space-x-2 sm:space-x-3">
+                        <span id="cd-seconds" class="font-cormorant text-xl min-[360px]:text-2xl min-[410px]:text-3xl sm:text-4xl md:text-5xl text-gray-800 leading-none font-semibold w-6 min-[360px]:w-8 min-[410px]:w-10 text-right">00</span>
+                        <div class="w-px h-6 xs:h-8 sm:h-10 bg-morandi-gold/30"></div>
+                        <span class="font-noto text-[9px] min-[360px]:text-[10px] sm:text-xs text-morandi-green tracking-wider writing-vertical whitespace-nowrap">Sec</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="details" class="py-20 relative w-full overflow-hidden">
+        <div class="absolute top-0 left-0 w-full h-full bg-morandi-green/5 opacity-40 z-0"></div>
+        <div class="max-w-3xl mx-auto px-4 relative z-10 w-full">
+            
+            <!-- Premium Editorial V-Card Details Wrapper -->
+            <div class="bg-white p-6 sm:p-10 md:p-14 rounded-3xl shadow-card border border-gray-100/80 mb-8 flex flex-col items-center text-center">
+                <h2 class="font-cormorant text-2xl sm:text-3xl text-morandi-gold tracking-widest mb-6 whitespace-nowrap">WEDDING DETAILS</h2>
+                
+                <div class="space-y-8 w-full">
+                    <!-- Date and Timing Rows -->
+                    <div class="flex flex-col items-center border-b border-gray-100 pb-8 w-full">
+                        <span class="font-noto text-xs sm:text-sm tracking-[0.2em] text-morandi-green mb-2 whitespace-nowrap">日期 DATE</span>
+                        <span class="font-noto text-base sm:text-lg text-gray-800 font-semibold tracking-wider whitespace-nowrap">2026 年 9 月 20 日 (星期日)</span>
+                        <span class="font-cormorant text-base sm:text-lg text-gray-400 mt-0.5 whitespace-nowrap">September 20, 2026</span>
+                        
+                        <!-- Premium side-by-side timestamps that elegantly break into column on mobile -->
+                        <div class="flex flex-col sm:flex-row sm:space-x-6 text-center mt-4 text-xs sm:text-sm text-gray-500 tracking-widest justify-center space-y-1.5 sm:space-y-0">
+                            <span class="whitespace-nowrap">入席時間：12:00 PM</span>
+                            <span class="hidden sm:inline text-morandi-gold/60">|</span>
+                            <span class="whitespace-nowrap font-medium text-gray-700">開席時間：12:30 PM</span>
+                        </div>
+                    </div>
+
+                    <!-- Location Rows featuring perfect mobile protection -->
+                    <div class="flex flex-col items-center w-full">
+                        <span class="font-noto text-xs sm:text-sm tracking-[0.2em] text-morandi-green mb-3 whitespace-nowrap">午宴地點 VENUE</span>
+                        <span class="font-noto text-lg sm:text-xl font-medium text-gray-800 tracking-widest mb-1.5 whitespace-nowrap">阿沐 Amour</span>
+                        <span class="font-noto text-xs sm:text-sm md:text-base text-gray-500 tracking-wider whitespace-nowrap">桃園市平鎮區廣仁里延平路二段371號</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Transportation Information Accordion -->
+            <div class="bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden w-full">
+                <button onclick="toggleAccordion('transport-acc', 'transport-icon')" class="w-full px-5 sm:px-6 py-4 sm:py-5 flex justify-between items-center bg-white hover:bg-gray-50/50 transition-colors duration-200">
+                    <div class="flex items-center space-x-3 min-w-0">
+                        <svg class="w-5 h-5 text-morandi-gold flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path>
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                        </svg>
+                        <span class="font-noto text-sm sm:text-base md:text-lg tracking-wider text-gray-800 font-medium whitespace-nowrap">交通指引 Transportation</span>
+                    </div>
+                    <svg id="transport-icon" class="w-4 h-4 sm:w-5 sm:h-5 text-gray-400 transform transition-transform duration-300 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                    </svg>
+                </button>
+                <div id="transport-acc" class="accordion-content bg-gray-50/30 px-5 sm:px-6">
+                    <div class="py-5 sm:py-6 space-y-4 font-noto text-xs sm:text-sm text-gray-600 leading-relaxed tracking-wide">
+                        <p class="border-l-2 border-morandi-gold/60 pl-3">
+                            <strong class="text-gray-800 whitespace-nowrap">自行開車：</strong><br>
+                            請導航至 <span class="whitespace-nowrap text-morandi-green font-medium">阿沐Amour</span>。園區內設有專屬免費停車場供貴賓使用，因車位有限，建議提早前來。
+                        </p>
+                        <p class="border-l-2 border-morandi-gold/60 pl-3">
+                            <strong class="text-gray-800 whitespace-nowrap">大眾運輸：</strong><br>
+                            • 搭乘火車至 <span class="whitespace-nowrap text-morandi-green font-medium">中壢火車站</span> 下車，轉乘計程車約 10-15 分鐘即可抵達會館。<br>
+                            • 搭乘桃園捷運至 <span class="whitespace-nowrap text-morandi-green font-medium">老街溪站</span>，轉乘計程車約 10-15 分鐘即可抵達。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="rsvp" class="py-20 bg-white w-full overflow-hidden">
+        <div class="max-w-2xl mx-auto px-4 w-full">
+            <div class="text-center mb-10">
+                <h2 class="font-cormorant text-2xl sm:text-3xl text-morandi-gold tracking-widest mb-2">RSVP</h2>
+                <p class="font-noto text-xs sm:text-sm text-gray-400 tracking-[0.2em] whitespace-nowrap">期待您的蒞臨與祝福</p>
+            </div>
+
+            <!-- Perfect success box displaying post submission -->
+            <div id="success-message" class="hidden text-center py-10 px-4 sm:px-6 bg-light-bg rounded-2xl border border-morandi-gold/20 shadow-soft-glow">
+                <svg class="w-14 h-14 text-morandi-green mx-auto mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                </svg>
+                <h3 class="font-noto text-xl sm:text-2xl text-gray-800 tracking-wider mb-2 font-medium whitespace-nowrap">回函成功</h3>
+                <p class="font-noto text-xs sm:text-sm text-gray-500 tracking-wide whitespace-nowrap">非常感謝您的回覆，我們婚禮見！</p>
+            </div>
+
+            <!-- Form sending details cleanly via target iframe -->
+            <form id="rsvp-form" action="https://docs.google.com/forms/d/e/1FAIpQLScmxQQ8xKuqMtD4Do7xCgqL3FgkxPXWq5YzSouwVmw3r32y9Q/formResponse" method="POST" target="hidden_iframe" class="space-y-6">
+                
+                <!-- Field 1: Name -->
+                <div>
+                    <label class="block mb-2 font-noto text-xs sm:text-sm tracking-wider text-gray-700 font-medium">
+                        姓名 <span class="font-cormorant text-morandi-green text-[10px] sm:text-xs ml-1 uppercase">Name</span>
+                    </label>
+                    <input type="text" name="entry.703582672" required class="w-full px-4 py-3 bg-light-bg border border-gray-200 rounded-xl text-xs sm:text-sm text-gray-700 font-noto transition-colors" placeholder="請輸入您的姓名">
+                </div>
+
+                <!-- Field 2: Relationship -->
+                <div>
+                    <label class="block mb-2 font-noto text-xs sm:text-sm tracking-wider text-gray-700 font-medium">
+                        關係 <span class="font-cormorant text-morandi-green text-[10px] sm:text-xs ml-1 uppercase">Relationship</span>
+                    </label>
+                    <div class="relative">
+                        <select name="entry.836936226" required class="w-full px-4 py-3 bg-light-bg border border-gray-200 rounded-xl text-xs sm:text-sm text-gray-700 font-noto appearance-none transition-colors">
+                            <option value="" disabled selected>請選擇您與新人的關係</option>
+                            <option value="男方親友">男方親友</option>
+                            <option value="女方親友">女方親友</option>
+                            <option value="男方主婚人好友">男方主婚人好友</option>
+                            <option value="女方主婚人好友">女方主婚人好友</option>
+                        </select>
+                        <div class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-4 text-gray-400">
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Field 3: Attendees Selection -->
+                <div>
+                    <label class="block mb-2 font-noto text-xs sm:text-sm tracking-wider text-gray-700 font-medium">
+                        參加人數 <span class="font-cormorant text-morandi-green text-[10px] sm:text-xs ml-1 uppercase">Attendees</span>
+                    </label>
+                    <div class="relative">
+                        <select id="attendee-count" name="entry.1351824208" required class="w-full px-4 py-3 bg-light-bg border border-gray-200 rounded-xl text-xs sm:text-sm text-gray-700 font-noto appearance-none transition-colors">
+                            <option value="" disabled selected>請選擇您的出席人數</option>
+                            <option value="0">不克出席，寄予最誠摯的祝福</option>
+                            <option value="1">1 人</option>
+                            <option value="2">2 人</option>
+                            <option value="3">3 人</option>
+                            <option value="4">4 人</option>
+                            <option value="5">5 人</option>
+                        </select>
+                        <div class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-4 text-gray-400">
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Dynamic Conditional Area: Shows only when attendees > 0 -->
+                <div id="conditional-fields" class="hidden space-y-6 bg-morandi-gold/5 p-5 sm:p-6 rounded-2xl border border-morandi-gold/10">
+                    
+                    <!-- Field 4: Dietary -->
+                    <div>
+                        <label class="block mb-2 font-noto text-xs sm:text-sm tracking-wider text-gray-700 font-medium">
+                            飲食需求 <span class="font-cormorant text-morandi-green text-[10px] sm:text-xs ml-1 uppercase">Dietary</span>
+                        </label>
+                        <div class="relative">
+                            <select id="dietary-select" name="entry.1831380347" class="w-full px-4 py-3 bg-white border border-gray-200 rounded-xl text-xs sm:text-sm text-gray-700 font-noto appearance-none transition-colors">
+                                <option value="" disabled selected>請選擇您的餐飲偏好</option>
+                                <option value="葷食">葷食</option>
+                                <option value="不吃牛">不吃牛</option>
+                                <option value="素食">素食</option>
+                            </select>
+                            <div class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-4 text-gray-400">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Field 5: Baby Chair -->
+                    <div>
+                        <label class="block mb-2 font-noto text-xs sm:text-sm tracking-wider text-gray-700 font-medium">
+                            兒童椅 <span class="font-cormorant text-morandi-green text-[10px] sm:text-xs ml-1 uppercase">Baby Chair</span>
+                        </label>
+                        <div class="relative">
+                            <select id="chair-select" name="entry.557110281" class="w-full px-4 py-3 bg-white border border-gray-200 rounded-xl text-xs sm:text-sm text-gray-700 font-noto appearance-none transition-colors">
+                                <option value="" disabled selected>請選擇是否需要兒童椅</option>
+                                <option value="不需要">不需要</option>
+                                <option value="需要">需要</option>
+                            </select>
+                            <div class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-4 text-gray-400">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Field 6: Wedding Cake -->
+                    <div>
+                        <label class="block mb-2 font-noto text-xs sm:text-sm tracking-wider text-gray-700 font-medium">
+                            喜餅 <span class="font-cormorant text-morandi-green text-[10px] sm:text-xs ml-1 uppercase">Wedding Cake</span>
+                        </label>
+                        <div class="relative">
+                            <select id="cake-select" name="entry.724316447" class="w-full px-4 py-3 bg-white border border-gray-200 rounded-xl text-xs sm:text-sm text-gray-700 font-noto appearance-none transition-colors">
+                                <option value="" disabled selected>請選擇喜餅款式</option>
+                                <option value="中式">中式</option>
+                                <option value="西式">西式</option>
+                            </select>
+                            <div class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-4 text-gray-400">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Field 7: Message -->
+                <div>
+                    <label class="block mb-2 font-noto text-xs sm:text-sm tracking-wider text-gray-700 font-medium">
+                        給新人的祝福或備註 <span class="font-cormorant text-morandi-green text-[10px] sm:text-xs ml-1 uppercase">Message</span>
+                    </label>
+                    <textarea name="entry.570714896" rows="4" class="w-full px-4 py-3 bg-light-bg border border-gray-200 rounded-xl text-xs sm:text-sm text-gray-700 font-noto transition-colors resize-none" placeholder="留下您的真摯祝福，或備註兒童椅數量等細節..."></textarea>
+                </div>
+
+                <!-- Submit Button -->
+                <div class="pt-2 text-center">
+                    <button type="submit" class="bg-morandi-gold hover:bg-[#c39162] text-white font-noto text-xs sm:text-sm tracking-widest py-3 px-12 rounded-full transition-all duration-300 shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 focus:outline-none whitespace-nowrap">
+                        送出回函 SUBMIT
+                    </button>
+                </div>
+            </form>
+
+            <!-- Embedded Hidden Target Iframe -->
+            <iframe name="hidden_iframe" id="hidden_iframe" style="display:none;"></iframe>
+        </div>
+    </section>
+
+    <footer class="py-8 text-center text-gray-400 font-cormorant bg-light-bg border-t border-gray-100">
+        <p class="tracking-widest whitespace-nowrap">H & F <span class="font-noto mx-2 text-[10px]">© 2026</span> Wedding Invitation</p>
+    </footer>
+
+    <script>
+        // --- 1. Accurate Countdown Timer Engine (Targeting Opening Time 12:30 PM) ---
+        const targetDate = new Date("2026-09-20T12:30:00").getTime();
+
+        function updateCountdown() {
+            const now = new Date().getTime();
+            const distance = targetDate - now;
+
+            if (distance < 0) {
+                document.getElementById("cd-days").innerText = "00";
+                document.getElementById("cd-hours").innerText = "00";
+                document.getElementById("cd-minutes").innerText = "00";
+                document.getElementById("cd-seconds").innerText = "00";
+                return;
+            }
+
+            const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+            const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+            document.getElementById("cd-days").innerText = String(days).padStart(2, '0');
+            document.getElementById("cd-hours").innerText = String(hours).padStart(2, '0');
+            document.getElementById("cd-minutes").innerText = String(minutes).padStart(2, '0');
+            document.getElementById("cd-seconds").innerText = String(seconds).padStart(2, '0');
+        }
+
+        setInterval(updateCountdown, 1000);
+        updateCountdown();
+
+        // --- 2. Transportation Accordion Controller ---
+        function toggleAccordion(contentId, iconId) {
+            const content = document.getElementById(contentId);
+            const icon = document.getElementById(iconId);
+            
+            if (content.classList.contains('open')) {
+                content.classList.remove('open');
+                icon.classList.remove('rotate-180');
+            } else {
+                content.classList.add('open');
+                icon.classList.add('rotate-180');
+            }
+        }
+
+        // --- 3. RSVP Conditional Fields Presentation Logic ---
+        const attendeeSelect = document.getElementById('attendee-count');
+        const conditionalFields = document.getElementById('conditional-fields');
+        const dietarySelect = document.getElementById('dietary-select');
+        const chairSelect = document.getElementById('chair-select');
+        const cakeSelect = document.getElementById('cake-select');
+
+        attendeeSelect.addEventListener('change', function(e) {
+            const count = parseInt(e.target.value);
+            if (count > 0) {
+                // Instantly reveal sections and apply strictly required fields
+                conditionalFields.classList.remove('hidden');
+                dietarySelect.setAttribute('required', 'required');
+                chairSelect.setAttribute('required', 'required');
+                cakeSelect.setAttribute('required', 'required');
+            } else {
+                // Clear inputs, hide sections and safely lift validations
+                conditionalFields.classList.add('hidden');
+                dietarySelect.removeAttribute('required');
+                chairSelect.removeAttribute('required');
+                cakeSelect.removeAttribute('required');
+                dietarySelect.value = '';
+                chairSelect.value = '';
+                cakeSelect.value = '';
+            }
+        });
+
+        // --- 4. Form Submission & State Machine to prevent Redirects ---
+        var submitted = false;
+        const rsvpForm = document.getElementById('rsvp-form');
+
+        rsvpForm.addEventListener('submit', function() {
+            submitted = true;
+        });
+
+        function showSuccessMessage() {
+            if (submitted) {
+                rsvpForm.style.display = 'none';
+                document.getElementById('success-message').classList.remove('hidden');
+                document.getElementById('rsvp').scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }
+        }
+
+        // Dynamic element load listener avoiding timing conflicts
+        document.getElementById('hidden_iframe').addEventListener('load', function() {
+            if (submitted) {
+                showSuccessMessage();
+            }
+        });
+    </script>
+</body>
+</html>
